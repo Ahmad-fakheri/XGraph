@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ExtensionManifest Version="7.0" ExtensionBundleId="com.fakheri.codelab" ExtensionBundleVersion="2.1.0" ExtensionBundleName="XGraph" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <ExtensionList><Extension Id="com.fakheri.codelab.panel" Version="2.1.0"/></ExtensionList>
+  <ExecutionEnvironment>
+    <HostList><Host Name="AEFT" Version="[17.0,99.9]"/></HostList>
+    <LocaleList><Locale Code="All"/></LocaleList>
+    <RequiredRuntimeList><RequiredRuntime Name="CSXS" Version="9.0"/></RequiredRuntimeList>
+  </ExecutionEnvironment>
+  <DispatchInfoList>
+    <Extension Id="com.fakheri.codelab.panel">
+      <DispatchInfo>
+        <Resources><MainPath>./index.html</MainPath><ScriptPath>./jsx/host.jsx</ScriptPath></Resources>
+        <Lifecycle><AutoVisible>true</AutoVisible></Lifecycle>
+        <UI>
+          <Type>Panel</Type><Menu>XGraph</Menu>
+          <Geometry><Size><Width>420</Width><Height>720</Height></Size><MinSize><Width>250</Width><Height>320</Height></MinSize><MaxSize><Width>4000</Width><Height>4000</Height></MaxSize></Geometry>
+        </UI>
+      </DispatchInfo>
+    </Extension>
+  </DispatchInfoList>
+</ExtensionManifest>

@@ -1,0 +1,57 @@
+window.FCL_TEXT = {
+  en: {
+    search: 'Search expressions…', all: 'All', favs: 'Favorites', mine: 'Mine', newCode: '+ New Code', settings: 'Settings', sync: 'Sync now',
+    syncing: 'Syncing…', synced: 'Online · {n} codes', offline: 'Offline · {n} codes', updated: 'Library updated', syncFail: 'Server not reachable. You can keep working offline.',
+    apply: 'Apply', run: 'Run script', save: 'Save', back: 'Back', more: 'More',
+    saveCopy: 'Save to Mine', edit: 'Edit details', read: 'Read from selected property', toggle: 'Turn expression on / off', remove: 'Remove from property', del: 'Delete',
+    title: 'Title', group: 'Group', desc: 'Description (optional)', advanced: 'Advanced', type: 'Type', defProp: 'Default property (used when nothing is selected)',
+    controls: 'Effect controls, one per line: slider | Name | 30', cancel: 'Cancel', ok: 'OK', saveTitle: 'Save code', editTitle: 'Edit details',
+    none: 'None', untitled: 'Untitled', fromProp: 'From property', noResult: 'Nothing found', noMine: 'No codes of your own yet. Press + New Code to write one.', noFav: 'Tap the star on a code to keep it here.',
+    applied: 'Applied to {x}', saved: 'Saved', removed: 'Expression removed (Ctrl+Z to undo)', toggled: 'Expression switched', readOk: 'Read. Edit it, then press Apply.',
+    ran: 'Script finished', empty: 'The editor is empty.', exprErr: 'Expression error: {x}', delAsk: 'Delete “{x}” for good?',
+    runAsk: 'Run “{x}” on your project? A script can change your whole project and files. Only run code you trust.',
+    photo: 'Choose your image', photoReset: 'Restore XGraph logo', authors: 'Authors of this extension', feedback: 'Suggestions and feedback:', color: 'Accent color', language: 'Language', size: 'Text size',
+    motion: 'Animations', siteCursor: 'Website cursor', importBtn: 'Import', exportBtn: 'Export mine', imported: '{n} codes imported', badFile: 'That file is not valid.',
+    exported: 'Exported', nothing: 'Nothing to export yet.', close: 'Done', diskFail: 'Could not save to disk.', draft: 'You have unsaved changes',
+    essentials: 'Essentials', explore: 'Explore', others: 'Others', waitProp: 'Select any property in the timeline…',
+    suggest: 'Suggest to Ahmad Fakheri', sugHead: 'Suggest an expression', author: 'Author', send: 'Send to Ahmad', removeExpr: 'Remove expression',
+    addToFolder: 'Add to my folder', newFolderBtn: '+ Folder', renameFolderBtn: '✎ Rename', deleteFolderBtn: '✕ Delete folder',
+    newFolderAsk: 'New folder name', renameFolderAsk: 'New folder name',
+    dropFolderAsk: 'Delete folder “{x}” and all its expressions?',
+    addToFolderAsk: 'Add to which folder? (new name = new folder)',
+    addedToFolder: 'Added to folder “{x}”.',
+    layerPlaceholder: '— Layer —', selectedLayerBtn: '◎ Selected layer', selectLayerFirst: 'Select a layer first.',
+    sugSent: 'Your suggestion has been sent.', sugFail: 'Could not send: {x}',
+    NOT_IN_AE: 'This works inside After Effects only.', NO_COMP: 'Open a composition first.', NO_PROP: 'Select a property in the timeline first.',
+    NO_EXPR: 'The selected property has no expression.', NO_EFFECTS: 'This layer cannot take effects (camera or light).', UNKNOWN_CMD: 'Unknown command.'
+  },
+  fa: {
+    search: 'جست‌وجوی اکسپرشن…', all: 'همه', favs: 'علاقه‌مندی', mine: 'کدهای من', newCode: '+ کد جدید', settings: 'تنظیمات', sync: 'همگام‌سازی',
+    syncing: 'در حال همگام‌سازی…', synced: 'آنلاین · {n} کد', offline: 'آفلاین · {n} کد', updated: 'کتابخانه به‌روز شد', syncFail: 'سرور در دسترس نیست. می‌توانی آفلاین ادامه بدهی.',
+    apply: 'اعمال', run: 'اجرای اسکریپت', save: 'ذخیره', back: 'برگشت', more: 'بیشتر',
+    saveCopy: 'ذخیره در کدهای من', edit: 'ویرایش مشخصات', read: 'خواندن از پراپرتی انتخاب‌شده', toggle: 'روشن / خاموش کردن اکسپرشن', remove: 'حذف از پراپرتی', del: 'حذف',
+    title: 'عنوان', group: 'گروه', desc: 'توضیح (اختیاری)', advanced: 'پیشرفته', type: 'نوع', defProp: 'پراپرتی پیش‌فرض (وقتی چیزی انتخاب نشده)',
+    controls: 'کنترل‌ها، هر خط: slider | Name | 30', cancel: 'انصراف', ok: 'تأیید', saveTitle: 'ذخیره‌ی کد', editTitle: 'ویرایش مشخصات',
+    none: 'هیچ‌کدام', untitled: 'بدون نام', fromProp: 'خوانده‌شده از پراپرتی', noResult: 'چیزی پیدا نشد', noMine: 'هنوز کدی نداری. دکمه‌ی + کد جدید را بزن.', noFav: 'ستاره‌ی کنار هر کد را بزن تا اینجا بماند.',
+    applied: 'روی {x} اعمال شد', saved: 'ذخیره شد', removed: 'اکسپرشن حذف شد (Ctrl+Z برمی‌گرداند)', toggled: 'وضعیت اکسپرشن عوض شد', readOk: 'خوانده شد. ویرایش کن و اعمال را بزن.',
+    ran: 'اسکریپت اجرا شد', empty: 'ادیتور خالی است.', exprErr: 'خطای اکسپرشن: {x}', delAsk: '«{x}» برای همیشه حذف شود؟',
+    runAsk: '«{x}» روی پروژه‌ات اجرا شود؟ اسکریپت می‌تواند کل پروژه و فایل‌ها را تغییر دهد. فقط کد مطمئن را اجرا کن.',
+    photo: 'انتخاب عکس دلخواه', photoReset: 'برگشت به لوگوی XGraph', authors: 'آتور (سازنده‌ی) این اکستنشن', feedback: 'برای پیشنهادات و انتقادات:', color: 'رنگ‌بندی', language: 'زبان', size: 'اندازه‌ی متن',
+    motion: 'انیمیشن‌ها', siteCursor: 'نشانگر موس سایت', importBtn: 'ورود کدها', exportBtn: 'خروجی کدهای من', imported: '{n} کد وارد شد', badFile: 'فایل معتبر نیست.',
+    exported: 'خروجی گرفته شد', nothing: 'هنوز چیزی برای خروجی نیست.', close: 'تمام', diskFail: 'ذخیره روی دیسک ناموفق بود.', draft: 'تغییر ذخیره‌نشده داری',
+    essentials: 'پایه', explore: 'کاوش', others: 'سایر', waitProp: 'در تایم‌لاین یک پارامتر انتخاب کن…',
+    suggest: 'پیشنهاد به احمد فاخری', sugHead: 'پیشنهاد اکسپرشن', author: 'نویسنده', send: 'ارسال برای احمد', removeExpr: 'حذف اکسپرشن',
+    addToFolder: 'افزودن به فولدر من', newFolderBtn: '+ فولدر', renameFolderBtn: '✎ تغییر نام', deleteFolderBtn: '✕ حذف فولدر',
+    newFolderAsk: 'اسم فولدر جدید', renameFolderAsk: 'اسم جدید فولدر',
+    dropFolderAsk: 'فولدر «{x}» و همه‌ی اکسپرشن‌هایش حذف شود؟',
+    addToFolderAsk: 'به کدام فولدر اضافه شود؟ (اسم جدید = فولدر جدید)',
+    addedToFolder: 'به فولدر «{x}» اضافه شد.',
+    layerPlaceholder: '— لایه —', selectedLayerBtn: '◎ لایه‌ی انتخاب‌شده', selectLayerFirst: 'اول یک لایه انتخاب کن.',
+    sugSent: 'پیشنهادت ارسال شد.', sugFail: 'ارسال نشد: {x}',
+    NOT_IN_AE: 'این کار فقط داخل افترافکت انجام می‌شود.', NO_COMP: 'اول یک Composition باز کن.', NO_PROP: 'اول در تایم‌لاین یک پراپرتی را انتخاب کن.',
+    NO_EXPR: 'پراپرتی انتخاب‌شده اکسپرشن ندارد.', NO_EFFECTS: 'این لایه افکت قبول نمی‌کند (دوربین یا نور).', UNKNOWN_CMD: 'دستور ناشناخته است.'
+  }
+};
+
+window.FCL_TEXT.en.zoom = 'Interface scale';
+window.FCL_TEXT.fa.zoom = 'اندازه‌ی رابط';
